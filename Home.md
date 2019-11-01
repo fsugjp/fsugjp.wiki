@@ -1,7 +1,68 @@
-## 日本 F# ユーザーグループ Wiki へようこそ！
+# 日本 F# ユーザーグループ Wiki へようこそ！
 
 日本 F# ユーザーグループ Wiki は，F# の各種情報・Tipsを日本語で解説する Wiki（になる予定）です．
 
-### コンテンツ
+## F# ことはじめ
 
-TODO
+* インストール
+* エディタ・IDEのセットアップ
+  - VSCode
+  - Vim
+  - Emacs
+* プロジェクト・ソリューションの構造
+* F# 構文の基礎
+
+## 入門 F#
+
+TBD
+
+## 応用 F#
+
+下に行くほどニッチになる
+
+* F# におけるリフレクション
+* Active Patterns を自作する
+* Units of Measure を作る・使う
+* Code Quotations を使う
+* `?` 演算子について
+* Computation Expressions を自作する
+* Type Providers を自作する
+* SRTP のすべて
+
+## 実用 F#
+
+業務で使うような内容
+
+* テストを書く
+* FAKE でビルドを自動化する
+* Fabulous + Xamarin で iOS/Android アプリを作る
+* Bolero + Blazor で SPA を作る
+* Giraffe + AWS Lambda でサーバーレスアプリを作る
+
+## ライブラリ・フレームワーク紹介
+
+なにをするライブラリなのか，どういうものが実装されているのか
+
+* 標準ライブラリ (FSharp.Core)
+* FSharp.Data
+* TaskBuilder.fs
+* FSharp.Interop.Dynamic
+* FSharp.Control.Reactive / FSharp.Control.AsyncSeq
+* Argu / FSharp.CommandLine
+* FSharpPlus
+
+## トラブルシューティング
+
+TBD
+
+## まとめ・読み物
+
+* C# → F# 文法チートシート
+* 将来入る予定の機能
+
+## リンク集
+
+* MSDN の歩き方
+* F# 解説サイト一覧
+* [便利なツール集](https://github.com/fsugjp/fsugjp/wiki/%E4%BE%BF%E5%88%A9%E3%81%AA%E3%83%84%E3%83%BC%E3%83%AB%E9%9B%86)
+* その他のリンク
