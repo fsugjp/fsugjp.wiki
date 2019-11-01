@@ -33,7 +33,7 @@ TBD
 
 ## 実用 F#
 
-業務で使うような内容
+趣味プログラムから業務で使うような内容まで
 
 * テストを書く
 * FAKE でビルドを自動化する
@@ -50,6 +50,7 @@ TBD
 * TaskBuilder.fs
 * FSharp.Interop.Dynamic
 * FSharp.Control.Reactive / FSharp.Control.AsyncSeq
+* FParsec
 * Argu / FSharp.CommandLine
 * FSharpPlus
 
@@ -60,6 +61,7 @@ TBD
 ## まとめ・読み物
 
 * C# → F# 文法チートシート
+* OCaml ユーザのための F# 入門
 * 将来入る予定の機能
 
 ## リンク集
