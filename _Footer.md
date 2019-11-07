@@ -1,1 +1,1 @@
-TODO
+fsugjp wiki の文章は [クリエイティブ・コモンズ 表示-継承 4.0](https://creativecommons.org/licenses/by-sa/4.0/) ライセンスのもとで利用可能です．
