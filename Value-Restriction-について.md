@@ -4,4 +4,4 @@ Value Restriction とは，**リテラル（＝ラムダ式・関数 or 引数�
 
 ## なぜ Value Restriction が必要なのか
 
-## Value Restriction が回避できたと思いきや回避できていない件，または量化されたリテラルの内部実装
+## Value Restriction が回避できちゃったと思いきや回避できていない件，または量化されたリテラルの内部実装
