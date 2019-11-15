@@ -2,7 +2,7 @@
 
 日本 F# ユーザーグループ Wiki (fsugjp wiki) は，F# の各種情報・Tipsを日本語で解説する Wiki（になる予定）です．
 
-解説で使用するサンプルコードはこのレポジトリの [Code](https://github.com/fsugjp/fsugjp) にあります（予定）．
+解説で使用するサンプルコードはこのレポジトリの [examples/](https://github.com/fsugjp/fsugjp/tree/master/examples) にあります（予定）．
 
 ## F# ことはじめ
 
