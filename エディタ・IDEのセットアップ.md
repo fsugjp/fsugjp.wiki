@@ -19,6 +19,8 @@
 
 VSCode を起動し， `Ctrl-P` で Quick Open ダイアログを出した後，`ext install Ionide.Ionide-fsharp` と入力して Enter キーで実行することでインストールできる．
 
+**本 Wiki では，これを使っていることを前提として解説する．**
+
 ### Ionide-Vim
 
 [Ionide-Vim](https://github.com/ionide/Ionide-vim) は Ionide-VSCode と同じく Ionide の提供する Vim/Neovim 用プラグインで，VSCode 版と比べて機能はやや少ないものの一般的な IDE と比べても遜色ない作りになっている．
